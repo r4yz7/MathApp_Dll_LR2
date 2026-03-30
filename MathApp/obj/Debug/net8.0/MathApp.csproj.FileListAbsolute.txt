@@ -1,0 +1,14 @@
+D:\university\4course\2 semestr\Lusenko component\dll\MathApp\MathApp\bin\Debug\net8.0\MathApp.exe
+D:\university\4course\2 semestr\Lusenko component\dll\MathApp\MathApp\bin\Debug\net8.0\MathApp.deps.json
+D:\university\4course\2 semestr\Lusenko component\dll\MathApp\MathApp\bin\Debug\net8.0\MathApp.runtimeconfig.json
+D:\university\4course\2 semestr\Lusenko component\dll\MathApp\MathApp\bin\Debug\net8.0\MathApp.dll
+D:\university\4course\2 semestr\Lusenko component\dll\MathApp\MathApp\bin\Debug\net8.0\MathApp.pdb
+D:\university\4course\2 semestr\Lusenko component\dll\MathApp\MathApp\obj\Debug\net8.0\MathApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\university\4course\2 semestr\Lusenko component\dll\MathApp\MathApp\obj\Debug\net8.0\MathApp.AssemblyInfoInputs.cache
+D:\university\4course\2 semestr\Lusenko component\dll\MathApp\MathApp\obj\Debug\net8.0\MathApp.AssemblyInfo.cs
+D:\university\4course\2 semestr\Lusenko component\dll\MathApp\MathApp\obj\Debug\net8.0\MathApp.csproj.CoreCompileInputs.cache
+D:\university\4course\2 semestr\Lusenko component\dll\MathApp\MathApp\obj\Debug\net8.0\MathApp.dll
+D:\university\4course\2 semestr\Lusenko component\dll\MathApp\MathApp\obj\Debug\net8.0\refint\MathApp.dll
+D:\university\4course\2 semestr\Lusenko component\dll\MathApp\MathApp\obj\Debug\net8.0\MathApp.pdb
+D:\university\4course\2 semestr\Lusenko component\dll\MathApp\MathApp\obj\Debug\net8.0\MathApp.genruntimeconfig.cache
+D:\university\4course\2 semestr\Lusenko component\dll\MathApp\MathApp\obj\Debug\net8.0\ref\MathApp.dll

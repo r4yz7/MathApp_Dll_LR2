@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\university\\4course\\2 semestr\\Lusenko component\\dll\\MathApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA121C1B-061D-40BA-A83D-F874F80C58E3}|MathApp\\MathApp.csproj|d:\\university\\4course\\2 semestr\\lusenko component\\dll\\mathapp\\mathapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA121C1B-061D-40BA-A83D-F874F80C58E3}|MathApp\\MathApp.csproj|solutionrelative:mathapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\university\\4course\\2 semestr\\Lusenko component\\dll\\MathApp\\MathApp\\Program.cs",
+              "RelativeDocumentMoniker": "MathApp\\Program.cs",
+              "ToolTip": "D:\\university\\4course\\2 semestr\\Lusenko component\\dll\\MathApp\\MathApp\\Program.cs",
+              "RelativeToolTip": "MathApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T11:33:57.154Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
